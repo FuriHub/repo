@@ -19,9 +19,8 @@ apps:
   # ---------------------
   # Actual Apps:
   # ---------------------
-  #de.cais.Emilia:
-  #  repo: misc-de/emilia
-  #  assets: ""
+  de.cais.Emilia:
+    repo: misc-de/emilia
   #de.cais.KeyFinder:
   #  repo: misc-de/KeyFinder
   #  assets: ""
