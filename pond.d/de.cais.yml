@@ -23,6 +23,8 @@ apps:
     repo: misc-de/emilia
   de.cais.Muga:
     repo: misc-de/Muga
+  de.cais.DrivePulse:
+    repo: misc-de/DrivePulse
   #de.cais.Schwupp:
   #  repo: misc-de/Schwupp
   #  assets: ""
