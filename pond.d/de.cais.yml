@@ -21,9 +21,6 @@ apps:
   # ---------------------
   de.cais.Emilia:
     repo: misc-de/emilia
-  #de.cais.KeyFinder:
-  #  repo: misc-de/KeyFinder
-  #  assets: ""
   de.cais.Muga:
     repo: misc-de/Muga
   #de.cais.Schwupp:
