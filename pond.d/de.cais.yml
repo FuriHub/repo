@@ -24,9 +24,8 @@ apps:
   #de.cais.KeyFinder:
   #  repo: misc-de/KeyFinder
   #  assets: ""
-  #de.cais.Muga:
-  #  repo: misc-de/Muga
-  #  assets: ""
+  de.cais.Muga:
+    repo: misc-de/Muga
   #de.cais.Schwupp:
   #  repo: misc-de/Schwupp
   #  assets: ""
