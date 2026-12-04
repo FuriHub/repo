@@ -19,10 +19,10 @@ apps:
   # ---------------------
   # Actual Apps:
   # ---------------------
-  io.github.x-vlad-x.Contrail:
+  io.github.x_vlad_x.Contrail:
     repo: x-vlad-x/contrail
     assets: "{name}-*-{arch}.flatpak"
-  io.github.x-vlad-x.Musette:
+  io.github.x_vlad_x.Musette:
     repo: x-vlad-x/musette
     assets: "{name}-*-{arch}.flatpak"
 
