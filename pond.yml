@@ -42,6 +42,7 @@ include:
   - pond.d/com.luigi311.yml
   - pond.d/de.cais.yml
   - pond.d/io.github.deluxo.yml
+  - pond.d/io.github.miscde.yml
   - pond.d/io.github.nico359.yml
   - pond.d/io.github.shinyvision.yml
   - pond.d/io.github.x_vlad_x.yml

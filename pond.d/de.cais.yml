@@ -19,15 +19,12 @@ apps:
   # ---------------------
   # Actual Apps:
   # ---------------------
-  #de.cais.Emilia:
-  #  repo: misc-de/emilia
-  #  assets: ""
-  #de.cais.KeyFinder:
-  #  repo: misc-de/KeyFinder
-  #  assets: ""
-  #de.cais.Muga:
-  #  repo: misc-de/Muga
-  #  assets: ""
+  de.cais.Emilia:
+    repo: misc-de/emilia
+  de.cais.Muga:
+    repo: misc-de/Muga
+  de.cais.DrivePulse:
+    repo: misc-de/DrivePulse
   #de.cais.Schwupp:
   #  repo: misc-de/Schwupp
   #  assets: ""
