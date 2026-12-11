@@ -22,3 +22,6 @@ apps:
   io.github.shinyvision.NextcloudGtk:
     repo: shinyvision/furios-nextcloud
     assets: "nextcloud-gtk.flatpak"
+  io.github.shinyvision.Circadia:
+    repo: shinyvision/circadia
+    assets: "circadia.flatpak"
