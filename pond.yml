@@ -29,6 +29,7 @@ apps:
   #org.example.Notes:
   #  repo: https://codeberg.org/alex/notes # Codeberg repos do not need 'forge' set
   #  assets: "{app_id}.flatpak"
+  #  categories: [Office, Utility]  # replaces the app's own categories
   #org.example.Paint:
   #  repo: https://forge.example.org/alex/paint
   #  forge: forgejo

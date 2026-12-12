@@ -22,4 +22,4 @@ apps:
   com.luigi311.fitness-tracker:
     repo: luigi311/fitness-tracker
     assets: "{app_id}.{arch}.flatpak"
-
+    categories: [HealthFitness]
