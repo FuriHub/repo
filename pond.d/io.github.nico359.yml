@@ -31,3 +31,6 @@ apps:
     repo: nico359/simplesync
   io.github.nico359.speedometer:
     repo: nico359/speedometer
+  io.github.nico359.battery:
+    repo: nico359/battery
+
