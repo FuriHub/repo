@@ -55,7 +55,7 @@ apps:
     repo: ajdunevent/Salutations
   net.dunevent.Sanctum:
     repo: ajdunevent/Sanctum
-  #net.dunevent.Tasku:
-  #  repo: ajdunevent/Tasku
+  net.dunevent.Tasku:
+    repo: ajdunevent/Tasku
   net.dunevent.Vexed:
     repo: ajdunevent/Vexed
