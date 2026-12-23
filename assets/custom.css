@@ -1,0 +1,18 @@
+/* FuriHub: the soft orange and violet light of FuriLabs' site, in dark mode only.
+   FrogPak's page HTML can change between versions; recheck this after upgrading. */
+:root[data-mode="dark"] body {
+  background-image:
+    radial-gradient(ellipse 55% 45% at 0% 0%, rgb(255 107 53 / .16), transparent 70%),
+    radial-gradient(ellipse 55% 45% at 100% 0%, rgb(110 90 230 / .20), transparent 70%),
+    radial-gradient(ellipse 60% 40% at 25% 100%, rgb(255 107 53 / .05), transparent 70%);
+  background-attachment: fixed;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-mode="light"]) body {
+    background-image:
+      radial-gradient(ellipse 55% 45% at 0% 0%, rgb(255 107 53 / .16), transparent 70%),
+      radial-gradient(ellipse 55% 45% at 100% 0%, rgb(110 90 230 / .20), transparent 70%),
+      radial-gradient(ellipse 60% 40% at 25% 100%, rgb(255 107 53 / .05), transparent 70%);
+    background-attachment: fixed;
+  }
+}

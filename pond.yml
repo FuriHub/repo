@@ -14,10 +14,16 @@ pond:
   logo-wide-dark: assets/logo-wide-dark.svg
   theme:
     mode: dark
-    accent: 486e20
-    accent-dark: 90dd40
-    background: f0f0f4
-    background-dark: 2e2e33
+    accent: c2410c
+    accent-dark: ff6b35
+    background: f6f5f4
+    background-dark: 0f0f13
+    ## original green theme
+    #accent: 486e20
+    #accent-dark: 90dd40
+    #background: f0f0f4
+    #background-dark: 2e2e33
+  css: assets/custom.css
   order: name
 
 apps:
